@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IED Hernán Venegas Carrillo - Tocaima, Cundinamarca | Portal Institucional y Gestión Académica">
+  <title>IED Hernán Venegas Carrillo | Tocaima</title>
+  
+  <!-- Fuentes e Iconos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ENCABEZADO Y NAVEGACIÓN -->
+<header class="header" id="inicio">
+  <a class="brand" href="#inicio">
+    <div class="logo-mark">HVC</div>
+    <div>
+      <span class="brand-small">INSTITUCIÓN EDUCATIVA DEPARTAMENTAL</span>
+      <strong>HERNÁN VENEGAS CARRILLO</strong>
+    </div>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menú"><i class="fa-solid fa-bars"></i></button>
+
+  <nav class="nav" id="mainNav">
+    <a class="active" href="#inicio">Inicio</a>
+    <a href="#institucion">Institución</a>
+    <a href="#comunidad">Comunidad</a>
+    <a href="#tecnicas">Media Técnicas</a>
+    <a href="#proyectos">Proyectos TICs</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <a class="login-top" href="#academico"><i class="fa-solid fa-user-lock"></i> Acceso Académico</a>
+</header>
+
+<main>
+
+<!-- SECCIÓN INICIO CON VIDEO DE FONDO -->
+<section class="hero">
+  <!-- Elemento Video en background con autoplay sin sonido y loop -->
+  <video class="hero-video-bg" autoplay loop muted playsinline poster="https://images.pexels.com/photos/256417/pexels-photo-256417.jpeg">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-students-walking-in-a-university-hallway-4412-large.mp4" type="video/mp4">
+  </video>
+  
+  <!-- Overlay oscuro para contraste -->
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-copy">
+      <span class="eyebrow"><i class="fa-solid fa-location-dot"></i> TOCAIMA · CUNDINAMARCA</span>
+      <h1>Formando el futuro con <em>excelencia, valores</em> y tecnología.</h1>
+      <p>
+        Una institución oficial comprometida con la formación integral de los jóvenes de Tocaima, combinando calidad académica, principios éticos y convenios técnicos SENA.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn btn-green" href="#institucion"><i class="fa-solid fa-graduation-cap"></i> Conoce la Institución</a>
+        <a class="btn btn-light" href="#tecnicas"><i class="fa-solid fa-layer-group"></i> Explorar Técnicas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN BIENVENIDOS -->
+<section class="welcome section" id="institucion">
+  <div class="welcome-image image-card">
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=85" alt="Estudiantes en aula de clases">
+    <div class="image-caption"><i class="fa-solid fa-camera"></i> Comunidad Educativa HVC · Tocaima</div>
+  </div>
+
+  <div class="welcome-text">
+    <span class="section-kicker">BIENVENIDOS A NUESTRA INSTITUCIÓN</span>
+    <h2>Una educación de calidad orientada hacia el futuro</h2>
+    <p>
+      La Institución Educativa Departamental Hernán Venegas Carrillo brinda formación académica e incluyente en el municipio de Tocaima. Preparamos ciudadanos responsables, críticos y líderes en competencias laborales, académicas y sociales.
+    </p>
+
+    <div class="values">
+      <div><span>01</span><strong>Excelencia Académica</strong><small>Formación orientada a pruebas de estado.</small></div>
+      <div><span>02</span><strong>Valores Humanos</strong><small>Educación en convivencia armónica.</small></div>
+      <div><span>03</span><strong>Innovación TICs</strong><small>Preparación para el entorno digital.</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTOS INSTITUCIONALES -->
+<section class="docs-section section" id="comunidad">
+  <div class="section-title centered">
+    <span class="section-kicker">DOCUMENTOS INSTITUCIONALES</span>
+    <h2>Nuestra Comunidad y Normativa</h2>
+    <p>Consulta los reglamentos, guías y criterios pedagógicos que rigen nuestro colegio.</p>
+  </div>
+
+  <div class="docs-grid">
+    <article class="doc-card">
+      <div class="doc-icon"><i class="fa-solid fa-book"></i></div>
+      <h3>Proyecto Educativo (PEI)</h3>
+      <p>Documento rector que define la filosofía, visión, misión y modelo pedagógico de la I.E.D. Hernán Venegas Carrillo.</p>
+      <a href="#" class="doc-link" onclick="alert('Descargando PEI...'); return false;"><i class="fa-solid fa-file-pdf"></i> Descargar PEI (PDF)</a>
+    </article>
+
+    <article class="doc-card">
+      <div class="doc-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+      <h3>Manual de Convivencia</h3>
+      <p>Normas, acuerdos, derechos y deberes que garantizan un entorno pacífico y formativo para todos los estudiantes.</p>
+      <a href="#" class="doc-link" onclick="alert('Descargando Manual...'); return false;"><i class="fa-solid fa-file-pdf"></i> Descargar Manual (PDF)</a>
+    </article>
+
+    <article class="doc-card">
+      <div class="doc-icon"><i class="fa-solid fa-chart-line"></i></div>
+      <h3>Sistema de Evaluación (SIE)</h3>
+      <p>Criterios, procesos de nivelación, escalas de valoración e informes periódicos del desempeño escolar.</p>
+      <a href="#" class="doc-link" onclick="alert('Descargando SIE...'); return false;"><i class="fa-solid fa-file-pdf"></i> Descargar SIE (PDF)</a>
+    </article>
+  </div>
+</section>
+
+<!-- ACCESO ACADÉMICO -->
+<section class="academic-wrapper" id="academico">
+  <div class="academic-container">
+    <div class="login-panel">
+      <div style="text-align: center; margin-bottom: 15px;">
+        <i class="fa-solid fa-shield-halved" style="font-size: 32px; color: var(--sage-dark);"></i>
+      </div>
+      <h3 style="text-align: center;">Plataforma Académica</h3>
+      <p style="text-align: center;">Ingresa con tus credenciales de estudiante o docente.</p>
+
+      <form id="loginForm">
+        <input id="username" type="text" placeholder="Usuario / Documento" required>
+        <div class="password-wrap">
+          <input id="password" type="password" placeholder="Contraseña" required>
+          <button type="button" id="showPassword">Mostrar</button>
+        </div>
+        <button class="btn btn-green full" type="submit"><i class="fa-solid fa-right-to-bracket"></i> Iniciar Sesión</button>
+      </form>
+      <a class="forgot" href="#" id="forgotPassword">¿Olvidaste tus datos de acceso?</a>
+      <div id="loginMessage"></div>
+    </div>
+
+    <div class="academic-info">
+      <span class="section-kicker">GESTIÓN Y NOTAS</span>
+      <h2>Tu información académica en un solo lugar</h2>
+      <p>A través de nuestro portal digital, los alumnos, acudientes y profesores pueden consultar el avance lectivo y los procesos institucionales en tiempo real.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA TÉCNICAS SENA -->
+<section class="section" id="tecnicas">
+  <div class="section-title centered">
+    <span class="section-kicker">FORMACIÓN ESPECIALIZADA</span>
+    <h2>Nuestras Media Técnicas SENA</h2>
+    <p>Ofrecemos titulaciones técnicas articuladas con el SENA para preparar profesionales aptos para el mercado laboral.</p>
+  </div>
+
+  <div class="tech-grid">
+    <article class="tech-card">
+      <div class="tech-image">
+        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=85" alt="Técnica en Contabilidad">
+        <span class="tech-badge">SENA</span>
+      </div>
+      <div class="tech-body">
+        <span class="tech-tag">MEDIA TÉCNICA</span>
+        <h3>Contabilidad</h3>
+        <p class="tech-subtitle">Contabilidad Sistematizada</p>
+        <div class="tech-meta">
+          <span><i class="fa-solid fa-graduation-cap"></i> <strong>Titulación:</strong> Técnico en Contabilidad SENA</span>
+          <span><i class="fa-solid fa-chalkboard-user"></i> <strong>Docente:</strong> Lic. Elsa Pinto</span>
+        </div>
+        <p class="tech-description">Formación en registros contables, análisis de costos y balances mediante software especializado.</p>
+      </div>
+    </article>
+
+    <article class="tech-card">
+      <div class="tech-image">
+        <img src="https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=900&q=85" alt="Técnica en SAE">
+        <span class="tech-badge">SENA</span>
+      </div>
+      <div class="tech-body">
+        <span class="tech-tag">MEDIA TÉCNICA</span>
+        <h3>SAE</h3>
+        <p class="tech-subtitle">Sistemas Alternos de Energía</p>
+        <div class="tech-meta">
+          <span><i class="fa-solid fa-graduation-cap"></i> <strong>Titulación:</strong> Técnico en SAE SENA</span>
+          <span><i class="fa-solid fa-chalkboard-user"></i> <strong>Docente:</strong> Ing. Manuel Robles</span>
+        </div>
+        <p class="tech-description">Diseño, instalación y mantenimiento de circuitos fotovoltaicos y paneles solares.</p>
+      </div>
+    </article>
+
+    <article class="tech-card">
+      <div class="tech-image">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Técnica en TICs">
+        <span class="tech-badge">DOBLE TITULACIÓN</span>
+      </div>
+      <div class="tech-body">
+        <span class="tech-tag">MEDIA TÉCNICA</span>
+        <h3>TICs</h3>
+        <p class="tech-subtitle">Tecnologías de la Información</p>
+        <div class="tech-meta">
+          <span><i class="fa-solid fa-graduation-cap"></i> <strong>Titulaciones:</strong> Técnico en TIC / Sistemas SENA</span>
+          <span><i class="fa-solid fa-chalkboard-user"></i> <strong>Docente:</strong> Ing. Alvaro Rodríguez</span>
+        </div>
+        <p class="tech-description">Desarrollo web, programación HTML/CSS/JS, soporte de computadores y redes de datos.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PROYECTOS TICS -->
+<section class="projects-section section" id="proyectos">
+  <div class="section-title">
+    <span class="section-kicker">INNOVACIÓN INSTITUCIONAL</span>
+    <h2>Proyectos Destacados TICs</h2>
+    <p>Iniciativas transversales lideradas por docentes y estudiantes de la especialidad técnica.</p>
+  </div>
+
+  <div class="projects-grid">
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?auto=format&fit=crop&w=800&q=85" alt="Proyecto Patitas al Rescate">
+      <div class="project-content">
+        <span class="project-tag">IMPACTO SOCIAL</span>
+        <h3>Patitas al Rescate</h3>
+        <p>Sensibilización, cuidado y protección animal en la comunidad de Tocaima.</p>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=800&q=85" alt="Proyecto Abuelitics">
+      <div class="project-content">
+        <span class="project-tag">INCLUSIÓN DIGITAL</span>
+        <h3>Abuelitics</h3>
+        <p>Capacitación en uso de smartphones e internet para los adultos mayores.</p>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=85" alt="Periódico Escolar HVC">
+      <div class="project-content">
+        <span class="project-tag">COMUNICACIÓN</span>
+        <h3>Periódico Digital HVC</h3>
+        <p>Medio informativo donde los alumnos redactan artículos y noticias institucionales.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- GALERÍA DE IMÁGENES -->
+<section class="section" id="galeria">
+  <div class="section-title">
+    <span class="section-kicker">GALERÍA HERVECA</span>
+    <h2>Momentos e Instalaciones</h2>
+  </div>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85" alt="Aulas de clase">
+    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=85" alt="Trabajo en equipo">
+    <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=700&q=85" alt="Biblioteca y campus">
+    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=700&q=85" alt="Eventos deportivos">
+    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=85" alt="Salón TICs">
+  </div>
+</section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+<footer id="contacto">
+  <div class="footer-brand">
+    <div class="logo-mark">HVC</div>
+    <div>
+      <strong>I.E.D. HERNÁN VENEGAS CARRILLO</strong>
+      <small>Municipio de Tocaima, Cundinamarca</small>
+    </div>
+  </div>
+
+  <div>
+    <strong>Ubicación y Contacto</strong>
+    <p>
+      <i class="fa-solid fa-location-dot"></i> Carrera 5 Calle 1ra, Barrio El Carmelo<br>
+      <i class="fa-solid fa-phone"></i> Tel: (601) 834 0213<br>
+      <i class="fa-solid fa-envelope"></i> iedhernanvenegascarrillo@gmail.com
+    </p>
+  </div>
+
+  <div>
+    <strong>Sedes Rurales</strong>
+    <p>
+      • Escuela Rural Guacaná<br>
+      • Escuela Rural Acuata<br>
+      • Escuela Rural La Colorada<br>
+      • Escuela Rural Armenia
+    </p>
+  </div>
+
+  <div>
+    <strong>Media Técnicas SENA</strong>
+    <ul>
+      <li><a href="#tecnicas">Técnico en TICs & Sistemas</a></li>
+      <li><a href="#tecnicas">Técnico en Contabilidad</a></li>
+      <li><a href="#tecnicas">Técnico en SAE</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 IED Hernán Venegas Carrillo · Desarrollado por estudiantes de la Media Técnica en TICs · Tocaima, Cundinamarca
+  </div>
+</footer>
+
+<!-- JAVASCRIPT INTEGRADO -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Menú desplegable para móviles
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    if (menuToggle && mainNav) {
+      menuToggle.addEventListener("click", () => {
+        mainNav.classList.toggle("open");
+      });
+    }
+
+    // Mostrar / Ocultar Contraseña
+    const passwordInput = document.getElementById("password");
+    const showPasswordBtn = document.getElementById("showPassword");
+
+    if (showPasswordBtn && passwordInput) {
+      showPasswordBtn.addEventListener("click", () => {
+        const isVisible = passwordInput.type === "text";
+        passwordInput.type = isVisible ? "password" : "text";
+        showPasswordBtn.textContent = isVisible ? "Mostrar" : "Ocultar";
+      });
+    }
+
+    // Validación Login
+    const loginForm = document.getElementById("loginForm");
+    const loginMsg = document.getElementById("loginMessage");
+
+    if (loginForm) {
+      loginForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const user = document.getElementById("username").value.trim();
+        const pass = passwordInput.value.trim();
+
+        if (!user || !pass) {
+          loginMsg.textContent = "Por favor completa todos los campos.";
+          loginMsg.style.cssText = "color:#a23a3a;font-size:12px;text-align:center;margin-top:12px;font-weight:bold;";
+          return;
+        }
+
+        loginMsg.textContent = "Demostración: Datos recibidos correctamente.";
+        loginMsg.style.cssText = "color:#40523b;font-size:12px;text-align:center;margin-top:12px;font-weight:bold;";
+      });
+    }
+  });
+</script>
+
+</body>
+</html>
